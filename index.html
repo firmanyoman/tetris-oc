@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tetris</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel">
+        <h1>Tetris</h1>
+        <div class="stat">
+          <span>Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="preview-wrap">
+          <span>Next</span>
+          <canvas id="next" width="96" height="96" aria-label="Next piece preview"></canvas>
+        </div>
+        <div class="controls">
+          <p>← → move</p>
+          <p>↓ soft drop</p>
+          <p>↑ rotate</p>
+          <p>Space hard drop</p>
+        </div>
+      </section>
+
+      <section class="board-wrap">
+        <canvas id="board" width="300" height="600" aria-label="Tetris board"></canvas>
+        <div id="overlay" class="overlay hidden" aria-live="polite">
+          <div class="dialog">
+            <h2>Game Over</h2>
+            <button id="restart" type="button">Restart</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
